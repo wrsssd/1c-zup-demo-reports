@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.ВидыДокументов" id="07b83981-af3a-42b1-a471-d666e94bbc85" configVersion="42b279f9b6eb584e9c458d191410e89400000000"/>
+		<Metadata name="Catalog.Сотрудники" id="47cf8d3c-f235-45b6-bf9e-ba878cd25c8e" configVersion="3a3094e4b7b58143a10628b8f4c711be00000000">
+			<Metadata name="Catalog.Сотрудники.Attribute.Подразделение" id="e344a6db-bf4d-4886-9f9a-fedd0f4fe9e4"/>
+		</Metadata>
+		<Metadata name="Configuration.Конфигурация" id="1f36d7b4-efb6-4f47-82c5-4af45b76179c" configVersion="f376ae8e4b219646aeaf13f28401818600000000"/>
+		<Metadata name="InformationRegister.СрокиДействияДокументов" id="1240df28-7cfc-4650-a244-f265024dbfc1" configVersion="dceb441d84b95d45820954a3d095a64f00000000">
+			<Metadata name="InformationRegister.СрокиДействияДокументов.Dimension.ВидыДокумента" id="4bf822cf-e01e-47c7-b7ac-9c718272f754"/>
+			<Metadata name="InformationRegister.СрокиДействияДокументов.Resource.ДатаОкончания" id="66605f60-4224-4890-9bec-f3a249af0057"/>
+			<Metadata name="InformationRegister.СрокиДействияДокументов.Resource.Ответственный" id="66718818-4fe7-4d87-b60b-ab84c4618a03"/>
+			<Metadata name="InformationRegister.СрокиДействияДокументов.Dimension.Сотрудник" id="fc7f64ea-2544-446a-bf1c-3c5eedcfdfda"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="d1b11336-64b3-4eca-9919-45d6f9da10e7" configVersion="e3caef649195184799b541a1fc89125300000000"/>
+		<Metadata name="Report.КонтрольСроковДокументов" id="13c39bd3-63da-45f9-b813-a308018b5f3c" configVersion="86f88077e8d74b40977b73a95467238500000000"/>
+		<Metadata name="Report.КонтрольСроковДокументов.Template.ОсновнаяСхемаКомпоновкиДанных" id="411583bf-9fc2-4205-a6ec-3751dc935d8b" configVersion="65da128132eac943afad090040c3fc5b00000000"/>
+		<Metadata name="Report.КонтрольСроковДокументов.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="411583bf-9fc2-4205-a6ec-3751dc935d8b.0" configVersion="12fd48236717b54980413fb1bb85c42e00000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
